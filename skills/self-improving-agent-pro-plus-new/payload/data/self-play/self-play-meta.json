@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "stats": {
+    "totalRefinements": 1,
+    "totalChallenges": 5,
+    "totalDefenses": 5,
+    "avgImprovement": 0,
+    "convergedSessions": 0
+  },
+  "_challengeIdCounter": 5,
+  "_cycleIdCounter": 1,
+  "savedAt": "2026-10-12T08:30:58.245Z"
+}

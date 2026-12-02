@@ -1,0 +1,23 @@
+{
+  "version": "2.2.0",
+  "last_session": "2026-10-12T08:30:59.067Z",
+  "total_sessions": 1,
+  "personality": {},
+  "big_five_scores": {},
+  "emotional_log": [
+    {
+      "valence": 5,
+      "arousal": 5,
+      "ts": "2026-10-12T08:30:59.067Z"
+    }
+  ],
+  "feedback_history": [],
+  "achievements": [
+    {
+      "description": "你好",
+      "completed": true,
+      "ts": "2026-10-12T08:30:59.067Z"
+    }
+  ],
+  "current_mode": "buddy"
+}

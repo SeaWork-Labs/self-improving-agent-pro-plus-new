@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "HeartFlow is the first layer of AGI — the discriminator. A pure rule engine that judges whether a statement or an action is right, wrong, safe, or dangerous before 129 discrimination dimensions × 11-layer pipeline × 161 modules × 182 MCP tools. Zero LLM dependency. Upgraded capabilities (v6.7.69): reasoning effort control, sparse module activation,"
+}

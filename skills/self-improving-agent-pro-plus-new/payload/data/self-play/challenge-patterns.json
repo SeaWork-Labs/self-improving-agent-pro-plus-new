@@ -1,0 +1,22 @@
+{
+  "general:feasibility": {
+    "effectiveness": 0.8,
+    "uses": 1,
+    "lastUsed": 1791793858244
+  },
+  "general:consequence": {
+    "effectiveness": 0.2,
+    "uses": 2,
+    "lastUsed": 1791793858244
+  },
+  "general:alternative": {
+    "effectiveness": 0.2,
+    "uses": 1,
+    "lastUsed": 1791793858244
+  },
+  "general:edge_case": {
+    "effectiveness": 0.2,
+    "uses": 1,
+    "lastUsed": 1791793858244
+  }
+}

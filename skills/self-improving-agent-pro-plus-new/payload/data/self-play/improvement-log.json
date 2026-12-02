@@ -1,0 +1,18 @@
+[
+  {
+    "judgmentId": "verify-cycle-1791793858239",
+    "cycles": 1,
+    "initialScore": 0.57,
+    "finalScore": 0.57,
+    "improvement": 0,
+    "converged": false,
+    "convergedAt": -1,
+    "challengeTypes": [
+      "feasibility",
+      "consequence",
+      "alternative",
+      "edge_case"
+    ],
+    "timestamp": 1791793858245
+  }
+]
